@@ -1,0 +1,8 @@
+Global beforeAll
+Starting test worker 3
+Global beforeEach
+Navigated to Google
+Global afterEach
+Last URL:  https://www.google.com/
+Global afterAll
+Finished with worker

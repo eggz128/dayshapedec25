@@ -1,0 +1,17 @@
+
+# Playwright
+node_modules/
+#It may actually be a good idea to keep a known good copy of node_modules with all the npm security breaches of late...
+
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+#Results should not normally be version controlled
+#as they are artifacts of running the tests
+#but I'll push them to the repo anyway so you have examples
+#/allure-report/
+#/allure-results/
+#/json-results/

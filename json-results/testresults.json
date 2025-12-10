@@ -1,0 +1,227 @@
+{
+  "config": {
+    "configFile": "E:\\JSTS\\dayshapedec25\\playwright.config.ts",
+    "rootDir": "E:/JSTS/dayshapedec25/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 10800000,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "title": "Steve's report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "json-results/testresults.json"
+        }
+      ],
+      [
+        "E:\\JSTS\\dayshapedec25\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "E:/JSTS/dayshapedec25/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "E:/JSTS/dayshapedec25/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/global-setup\\.ts/"
+        ],
+        "timeout": 120000
+      },
+      {
+        "outputDir": "E:/JSTS/dayshapedec25/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "teardown",
+        "name": "teardown",
+        "testDir": "E:/JSTS/dayshapedec25/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/global-teardown\\.ts/"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "E:/JSTS/dayshapedec25/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "E:/JSTS/dayshapedec25/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "E:/JSTS/dayshapedec25/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "E:/JSTS/dayshapedec25/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "E:/JSTS/dayshapedec25/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "E:/JSTS/dayshapedec25/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
+    "version": "1.57.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "example.spec.ts",
+      "file": "example.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "has title",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2486,
+                  "error": {
+                    "message": "Error: use() was not called in fixture \"forEachTest\"",
+                    "stack": "Error: use() was not called in fixture \"forEachTest\""
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: use() was not called in fixture \"forEachTest\""
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Global beforeAll\n"
+                    },
+                    {
+                      "text": "Starting test worker 3\n"
+                    },
+                    {
+                      "text": "Global beforeEach\n"
+                    },
+                    {
+                      "text": "Navigated to Google\n"
+                    },
+                    {
+                      "text": "Global afterEach\n"
+                    },
+                    {
+                      "text": "Last URL:  https://www.google.com/\n"
+                    },
+                    {
+                      "text": "Global afterAll\n"
+                    },
+                    {
+                      "text": "Finished with worker\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-12-10T15:00:19.644Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "E:\\JSTS\\dayshapedec25\\test-results\\example-has-title-firefox\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "E:\\JSTS\\dayshapedec25\\test-results\\example-has-title-firefox\\error-context.md"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a30a6eba6312f6b87ea5-f53a5ad453cd33dc57d5",
+          "file": "example.spec.ts",
+          "line": 4,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-12-10T15:00:16.664Z",
+    "duration": 5661.346000000005,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

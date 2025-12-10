@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","12916","test","chromium","2025-12-10","failed","2025-12-10","A test suite > An inner test suite","test-2.spec.ts","",""
+"","4309","all products","chromium","2025-12-10","passed","2025-12-10","","test-1.spec.ts","",""
+"","4061","Screenshots","chromium","2025-12-10","passed","2025-12-10","","screenshots.spec.ts","",""
+"","3018","Generic methods","chromium","2025-12-10","passed","2025-12-10","A test suite","test-2.spec.ts","",""
